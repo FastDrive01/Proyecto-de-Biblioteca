@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\RepositorioLibros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RepositorioLibros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\RepositorioClientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RepositorioClientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\RepositorioCategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RepositorioCategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Editorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Editorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\IRepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:IRepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAAAIsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:24:02.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RepositorioLibros.cs",
+              "DocumentMoniker": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\RepositorioLibros.cs",
+              "RelativeDocumentMoniker": "RepositorioLibros.cs",
+              "ToolTip": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\RepositorioLibros.cs",
+              "RelativeToolTip": "RepositorioLibros.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAADsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:24:02.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RepositorioClientes.cs",
+              "DocumentMoniker": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\RepositorioClientes.cs",
+              "RelativeDocumentMoniker": "RepositorioClientes.cs",
+              "ToolTip": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\RepositorioClientes.cs",
+              "RelativeToolTip": "RepositorioClientes.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAADMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:38:19.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RepositorioCategorias.cs",
+              "DocumentMoniker": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\RepositorioCategorias.cs",
+              "RelativeDocumentMoniker": "RepositorioCategorias.cs",
+              "ToolTip": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\RepositorioCategorias.cs",
+              "RelativeToolTip": "RepositorioCategorias.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:24:02.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Prestamo.cs",
+              "DocumentMoniker": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Prestamo.cs",
+              "RelativeDocumentMoniker": "Prestamo.cs",
+              "ToolTip": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Prestamo.cs",
+              "RelativeToolTip": "Prestamo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:24:02.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Libro.cs",
+              "RelativeDocumentMoniker": "Libro.cs",
+              "ToolTip": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Libro.cs",
+              "RelativeToolTip": "Libro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:24:02.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\IRepositorio.cs",
+              "RelativeDocumentMoniker": "IRepositorio.cs",
+              "ToolTip": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\IRepositorio.cs",
+              "RelativeToolTip": "IRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:24:02.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Editorial.cs",
+              "DocumentMoniker": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Editorial.cs",
+              "RelativeDocumentMoniker": "Editorial.cs",
+              "ToolTip": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Editorial.cs",
+              "RelativeToolTip": "Editorial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:24:02.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Cliente.cs",
+              "RelativeDocumentMoniker": "Cliente.cs",
+              "ToolTip": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Cliente.cs",
+              "RelativeToolTip": "Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:24:02.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Categoria.cs",
+              "RelativeDocumentMoniker": "Categoria.cs",
+              "ToolTip": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Categoria.cs",
+              "RelativeToolTip": "Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:24:02.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Autor.cs",
+              "DocumentMoniker": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Autor.cs",
+              "RelativeDocumentMoniker": "Autor.cs",
+              "ToolTip": "C:\\Users\\DaniD\\Downloads\\UNIDEP\\Programaci\u00F3n Orientada a Objetos\\Proyecto Biblioteca 2\\BibliotecaPOO25-main\\BibliotecaPOO25-main\\Biblioteca\\Autor.cs",
+              "RelativeToolTip": "Autor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:24:00.201Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
